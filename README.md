@@ -5,7 +5,7 @@ TMDB 영화 데이터로 예산·상영시간·개봉 시기·언어·장르를 
 ## 데이터 출처
 - Kaggle **TMDB Movie Metadata** (`tmdb_5000_movies.csv`, 4,803편 × 20열, 원자료: The Movie Database)
 - https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
-- 원본 CSV는 용량 문제로 이 저장소에 올리지 않았습니다. 위 링크에서 내려받아 코드와 같은 폴더에 두세요.
+- 원본 CSV(`tmdb_5000_movies.csv`, 약 5.7MB)도 이 저장소에 함께 올려 두었습니다. 코드와 같은 폴더에서 실행하세요.
 
 ## 분석 요약
 | 항목 | 내용 |
@@ -16,6 +16,7 @@ TMDB 영화 데이터로 예산·상영시간·개봉 시기·언어·장르를 
 | 결과 | 정확도 0.63 (찍기 기준 0.56), 정밀도 0.73, 재현율 0.53, F1 0.61 |
 
 ## 파일
+- `tmdb_5000_movies.csv` : 분석에 사용한 원본 데이터
 - `movie_hit_classification.py` : 전처리 → 학습 → 평가 코드
 - `영화흥행예측_프로젝트설명.pptx` : 프로젝트 설명 PPT
 
